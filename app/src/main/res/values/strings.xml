@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Un toque</string>
+    <string name="accessibility_description">Permite activar Dividir pantalla con un toque.</string>
+</resources>
